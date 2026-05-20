@@ -1,0 +1,363 @@
+         * {
+             margin: 0;
+             padding: 0;
+             box-sizing: border-box;
+             font-family: system-ui, -apple-system, sans-serif;
+         }
+
+         body {
+             background: #1a1a1a;
+             min-height: 100vh;
+             display: flex;
+         }
+
+         .sidebar {
+             width: 250px;
+             background: #125987;
+             color: white;
+             padding: 1.5rem;
+             position: fixed;
+             height: 100vh;
+         }
+
+         .logo-container {
+             text-align: center;
+             margin-bottom: 2rem;
+         }
+
+         .logo {
+             width: 100%;
+             height: 100%;
+             border-radius: 50%;
+         }
+
+         .menu-item {
+             display: flex;
+             align-items: center;
+             padding: 0.75rem 1rem;
+             margin: 0.5rem 0;
+             border-radius: 0.5rem;
+             cursor: pointer;
+             transition: background-color 0.2s;
+             color: white;
+             text-decoration: none;
+         }
+
+         .menu-item:hover {
+             background-color: #1e4fcd;
+         }
+
+         .menu-item i {
+             margin-right: 1rem;
+             width: 20px;
+         }
+
+         .logout {
+             position: absolute;
+             bottom: 1.5rem;
+             width: calc(100% - 3rem);
+         }
+
+         .main-content {
+            margin-left: 250px;
+            padding: 2rem;
+            flex: 1;
+            background-color: white;
+        }
+
+         .reservation-title {
+             font-size: 1.2rem;
+             margin-bottom: 0.5rem;
+             color: #333;
+         }
+
+         .reservation-subtitle {
+             font-size: 0.9rem;
+             color: #666;
+             margin-bottom: 2rem;
+         }
+
+         .calendar-header {
+             display: flex;
+             justify-content: space-between;
+             align-items: center;
+             margin-bottom: 1rem;
+         }
+
+         .month-nav {
+             display: flex;
+             align-items: center;
+             gap: 1rem;
+         }
+
+         .nav-btn {
+             background: none;
+             border: none;
+             cursor: pointer;
+             color: #1e40af;
+         }
+
+         .calendar {
+             width: 100%;
+             border-collapse: collapse;
+             margin-bottom: 2rem;
+         }
+
+         .calendar th {
+             padding: 0.5rem;
+             color: #666;
+             font-weight: normal;
+         }
+
+         .calendar td {
+             padding: 0.5rem;
+             text-align: center;
+             cursor: pointer;
+             border-radius: 4px;
+         }
+
+         .calendar td:hover {
+             background-color: #f0f0f0;
+         }
+
+         .form-group {
+             margin-bottom: 1.5rem;
+         }
+
+         .form-label {
+             display: block;
+             margin-bottom: 0.5rem;
+             color: #333;
+             font-weight: 500;
+         }
+
+         .form-select,
+         .form-input,
+         .form-textarea {
+             width: 100%;
+             padding: 0.75rem;
+             border: 1px solid #ddd;
+             border-radius: 4px;
+             font-size: 0.9rem;
+         }
+
+         .form-select {
+             appearance: none;
+             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+             background-repeat: no-repeat;
+             background-position: right 0.75rem center;
+             background-size: 12px;
+         }
+
+         .selected-day {
+             background-color: #1e40af;
+             color: white;
+         }
+
+         .disabled-day {
+             color: #ccc;
+             cursor: not-allowed;
+         }
+
+         .event-type-dropdown {
+             position: relative;
+         }
+
+         .dropdown-content {
+             display: none;
+             position: absolute;
+             top: 100%;
+             left: 0;
+             right: 0;
+             background: white;
+             border: 1px solid #ddd;
+             border-radius: 4px;
+             z-index: 1000;
+             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+         }
+
+         .dropdown-content.show {
+             display: block;
+         }
+
+         .dropdown-item {
+             padding: 0.75rem;
+             cursor: pointer;
+         }
+
+         .dropdown-item:hover {
+             background-color: #f0f0f0;
+         }
+
+         .selected-day {
+             background-color: #1e40af;
+             color: white;
+         }
+
+         /*timepicker*/
+         .datetime-picker-container {
+             background: white;
+             border-radius: 8px;
+             /* box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); */
+             width: 100%;
+             /* max-width: 300px; */
+         }
+
+         h2 {
+             text-align: center;
+             margin-bottom: 1.5rem;
+             color: #1a73e8;
+             font-size: 20px;
+         }
+
+         .time-picker-group {
+             margin-bottom: 1rem;
+         }
+
+         .time-label,
+         .date-label {
+             display: block;
+             margin-bottom: 0.5rem;
+             color: #333;
+             font-size: 14px;
+             font-weight: 500;
+         }
+
+         .time-input,
+         .date-input {
+             width: 100%;
+             padding: 0.75rem;
+             border: 1px solid #ddd;
+             border-radius: 4px;
+             font-size: 16px;
+             cursor: pointer;
+             transition: border-color 0.3s ease;
+         }
+
+         .date-input:focus,
+         .time-input:focus {
+             outline: none;
+             border-color: #1a73e8;
+             box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.1);
+         }
+
+         .time-suggestions {
+             margin-top: 1rem;
+         }
+
+         .suggestion-button {
+             display: inline-block;
+             margin: 0.25rem;
+             padding: 0.5rem 1rem;
+             background: #f1f3f4;
+             border: 1px solid #ddd;
+             border-radius: 20px;
+             color: #333;
+             font-size: 14px;
+             cursor: pointer;
+             transition: all 0.3s ease;
+         }
+
+         .suggestion-button:hover {
+             background: #e8f0fe;
+             border-color: #1a73e8;
+             color: #1a73e8;
+         }
+
+         .selected {
+             background: #e8f0fe;
+             border-color: #1a73e8;
+             color: #1a73e8;
+         }
+
+         .time-input-container {
+             position: relative;
+         }
+
+         /* .time-icon,.date-icon {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #666;
+            pointer-events: none;
+        } */
+
+         /* Time restrictions notice */
+         .time-notice {
+             margin-top: 1rem;
+             padding: 0.75rem;
+             background: #f8f9fa;
+             border-radius: 4px;
+             font-size: 12px;
+             color: #666;
+             line-height: 1.4;
+         }
+
+         /*time picker*/
+
+
+         /* Base styles for the button */
+         .custom-button {
+             background-color: #4CAF50;
+             /* Green */
+             color: white;
+             /* Text color */
+             border: none;
+             /* Remove borders */
+             border-radius: 8px;
+             /* Rounded corners */
+             padding: 12px 24px;
+             /* Spacing inside the button */
+             font-size: 16px;
+             /* Text size */
+             /* Bold text */
+             cursor: pointer;
+             /* Pointer cursor on hover */
+             transition: background-color 0.3s ease, transform 0.2s ease;
+             /* Smooth transitions */
+         }
+
+         /* Hover effect */
+         .custom-button:hover {
+             background-color: #45a049;
+             /* Slightly darker green */
+
+             /* Slight zoom */
+         }
+
+         /* Active state */
+         .custom-button:active {
+             background-color: #3e8e41;
+             /* Even darker green */
+
+         }
+         
+         .suggestion-button.disabled {
+            background-color: #e0e0e0;
+            color: #888;
+            cursor: not-allowed;
+            opacity: 0.7;
+            position: relative;
+        }
+        
+        .suggestion-button.disabled::after {
+            content: "Reserved";
+            position: absolute;
+            font-size: 0.8em;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #ff0000;
+        }
+        
+        .suggestion-button.disabled:hover {
+            background-color: #e0e0e0;
+            transform: none;
+        }
+        
+        
+        .suggestion-button.selected {
+            background-color: #007bff;
+            color: white;
+        }

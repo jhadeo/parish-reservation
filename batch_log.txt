@@ -1,0 +1,47 @@
+Starting reminder script at Sun 11/24/2024 11:05:30.88 
+PHP Warning:  Undefined variable $username in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 15
+
+Warning: Undefined variable $username in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 15
+PHP Warning:  Undefined variable $password in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 15
+
+Warning: Undefined variable $password in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 15
+Connection failed: SQLSTATE[HY000] [1045] Access denied for user ''@'localhost' (using password: NO)Finished at Sun 11/24/2024 11:05:30.97 
+Starting reminder script at Sun 11/24/2024 11:06:10.92 
+PHP Warning:  Undefined variable $pdo in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 23
+
+Warning: Undefined variable $pdo in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 23
+PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php:23
+Stack trace:
+#0 {main}
+  thrown in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 23
+
+Fatal error: Uncaught Error: Call to a member function prepare() on null in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php:23
+Stack trace:
+#0 {main}
+  thrown in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 23
+Finished at Sun 11/24/2024 11:06:11.01 
+Starting reminder script at Sun 11/24/2024 11:08:01.71 
+PHP Warning:  Undefined variable $sql in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 24
+
+Warning: Undefined variable $sql in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 24
+PHP Fatal error:  Uncaught mysqli_sql_exception: Query was empty in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php:24
+Stack trace:
+#0 C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php(24): mysqli->prepare('')
+#1 {main}
+  thrown in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 24
+
+Fatal error: Uncaught mysqli_sql_exception: Query was empty in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php:24
+Stack trace:
+#0 C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php(24): mysqli->prepare('')
+#1 {main}
+  thrown in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\email-reminder.php on line 24
+Finished at Sun 11/24/2024 11:08:01.81 
+Starting reminder script at Sun 11/24/2024 11:18:29.61 
+Finished at Sun 11/24/2024 11:18:32.87 
+Starting reminder script at Sun 11/24/2024 12:09:57.84 
+Finished at Sun 11/24/2024 12:09:59.60 
+Starting reminder script at Tue 11/26/2024 10:56:43.69 
+PHP Warning:  Undefined array key "HTTP_HOST" in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\connect.php on line 7
+
+Warning: Undefined array key "HTTP_HOST" in C:\Programming\XAMPP\htdocs\sadproj\ParishReservation\connect.php on line 7
+Email sent, use cron job next time!No emails to send, going back to home!<meta http-equiv="refresh" content="1;url=index.html">Finished at Tue 11/26/2024 10:56:47.58 

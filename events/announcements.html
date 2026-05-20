@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements Management</title>
+    <link rel="stylesheet" href="announcements.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo-container">
+            <img src="../assets/parishlogo.png" alt="Church Logo" class="logo">
+        </div>
+        <nav>
+            <a href="dashboard.php" class="menu-item">
+                <i class="fas fa-home"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="admin-manage.php" class="menu-item">
+                <i class="fas fa-calendar"></i>
+                <span>Manage Reservations</span>
+            </a>
+            <a href="reports/reports.php" class="menu-item">
+                <i class="fas fa-dollar-sign"></i>
+                <span>Reports</span>
+            </a>
+            <a href="#" class="menu-item active">
+                <i class="fas fa-bullhorn"></i>
+                <span>Create Announcement</span>
+            </a>
+            <a href="profile/profile.php" class="menu-item">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </nav>
+        <a href="../accounts/logout.php" class="menu-item logout">
+            <i class="fas fa-sign-out-alt"></i>
+            <span>Log out</span>
+        </a>
+    </div>
+
+    <main class="main-content">
+        <h1 class="dashboard-title">Announcements Management</h1>
+        
+        <div class="announcement-content">
+            <div class="announcement-form-container">
+                <h2>Create New Announcement</h2>
+                <form id="announcement-form" method="POST" action="">
+                    <div class="form-group">
+                        <label for="announcement_title">Announcement Title</label>
+                        <input type="text" id="announcement_title" name="announcement_title" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="announcement_content">Announcement Content</label>
+                        <textarea id="announcement_content" name="announcement_content" rows="10" required></textarea>
+                    </div>
+
+                 
+
+                    <div class="form-group">
+                        <button type="submit" class="submit-btn">Submit Announcement</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="existing-announcements-container">
+                <h2 id="existing">Existing Announcements</h2>
+                <div class="announcements-list">
+                    <div class="announcement-card">
+                        <div class="announcement-header">
+                            <h3>Welcome to Our Parish</h3>
+                            <div class="announcement-actions">
+                              
+                            </div>
+                        </div>
+                        <p class="announcement-excerpt">Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                        <div class="announcement-footer">
+                            <span class="announcement-date">Created: Nov 26, 2024</span>
+                            <div class="visibility-toggle">
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider">
+                                        <span class="visible-label">Visible</span>
+                                        <span class="archived-label">Archived</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="announcement-card">
+                        <div class="announcement-header">
+                            <h3>Community Event Next Month</h3>
+                           
+                        </div>
+                        <p class="announcement-excerpt">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...</p>
+                        <div class="announcement-footer">
+                            <span class="announcement-date">Created: Nov 20, 2024</span>
+                            <div class="visibility-toggle">
+                                <label class="switch">
+                                    <input type="checkbox">
+                                    <span class="slider">
+                                        <span class="visible-label">Visible</span>
+                                        <span class="archived-label">Archived</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Edit Announcement Modal -->
+  
+
+    <script src="announcement.js"></script>
+</body>
+</html>

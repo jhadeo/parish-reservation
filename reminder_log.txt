@@ -1,0 +1,40 @@
+2024-11-24 04:18:29 - Script started
+2024-11-24 04:18:29 - Executing query
+2024-11-24 04:18:29 - Found 1 reservations for today
+2024-11-24 04:18:29 - Preparing email for: jhade.orbigoso@gmail.com
+2024-11-24 04:18:32 - Email sent successfully to: jhade.orbigoso@gmail.com
+2024-11-24 04:18:32 - Script completed successfully
+2024-11-24 05:09:57 - Script started
+2024-11-24 05:09:57 - Executing query
+2024-11-24 05:09:57 - Found 1 reservations for today
+2024-11-24 05:09:57 - Preparing email for: jhade.orbigoso@gmail.com
+2024-11-24 05:09:59 - Failed to send email to jhade.orbigoso@gmail.com: SMTP Error: Could not authenticate.
+2024-11-24 05:09:59 - Script completed successfully
+2024-11-25 10:24:05 - Script started
+2024-11-25 10:24:05 - Executing query
+2024-11-25 10:24:05 - Found 1 reservations for today
+2024-11-25 10:24:05 - Preparing email for: jhade.orbigoso@gmail.com
+2024-11-25 10:24:08 - Email sent successfully to: jhade.orbigoso@gmail.com
+2024-11-25 10:24:08 - Script completed successfully
+2024-11-25 11:47:35 - Script started
+2024-11-25 11:47:35 - Executing query
+2024-11-25 11:47:35 - Found 0 reservations for today
+2024-11-25 11:47:35 - Script completed successfully
+2024-11-25 11:47:38 - Script started
+2024-11-25 11:47:38 - Executing query
+2024-11-25 11:47:38 - Found 0 reservations for today
+2024-11-25 11:47:38 - Script completed successfully
+2024-11-25 11:48:13 - Script started
+2024-11-25 11:48:13 - Executing query
+2024-11-25 11:48:13 - Found 0 reservations for today
+2024-11-25 11:48:13 - Script completed successfully
+2024-11-25 11:49:36 - Script started
+2024-11-25 11:49:36 - Executing query
+2024-11-25 11:49:36 - Found 0 reservations for today
+2024-11-25 11:49:36 - Script completed successfully
+2024-11-26 03:56:43 - Script started
+2024-11-26 03:56:43 - Executing query
+2024-11-26 03:56:43 - Found 1 reservations for today
+2024-11-26 03:56:43 - Preparing email for: danielgeli02@gmail.com
+2024-11-26 03:56:47 - Email sent successfully to: danielgeli02@gmail.com
+2024-11-26 03:56:47 - Script completed successfully
